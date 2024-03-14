@@ -45,12 +45,5 @@ The following steps provide a high-level overview of the deployment process. Det
 12. **Create Auto Scaling Group:** Ensure application scalability by setting up an auto-scaling group.
 13. **Final Verification:** Confirm that the application is accessible and fully operational.
 
-## Contributing
-
-Contributions to the vProfile project are welcome! Whether it's feature requests, bug reports, or code contributions, feel free to open an issue or pull request on the GitHub repository. Let's work together to enhance vProfile and make it even more robust and user-friendly.
-
-## Support
-
-If you encounter any problems during the setup or have any questions regarding the deployment process, please reach out by opening an issue on the GitHub repository. Your feedback is invaluable in improving the project and assisting others in the community.
 
 Thank you for exploring the vProfile project wiki. Happy deploying!
